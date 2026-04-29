@@ -1,0 +1,12 @@
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\obj\Debug\Atividade 07.csproj.AssemblyReference.cache
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\obj\Debug\Atividade_07.Atividade07.resources
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\obj\Debug\Atividade_07.Properties.Resources.resources
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\obj\Debug\Atividade 07.csproj.GenerateResource.cache
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\obj\Debug\Atividade 07.csproj.CoreCompileInputs.cache
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\bin\Debug\Atividade 07.exe.config
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\bin\Debug\Atividade 07.exe
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\bin\Debug\Atividade 07.pdb
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\obj\Debug\Atividade 07.exe
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\obj\Debug\Atividade 07.pdb
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\obj\Debug\Atividade_07.Exe1.resources
+C:\Users\Aluno\Downloads\Gabriel Ativs\Atividade 07\obj\Debug\Atividade_07.Exe2.resources
